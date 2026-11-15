@@ -77,6 +77,27 @@ the exact wording matters, and keep quotes short.
 Opinions, plans and hypotheses are fine without sources, but say that they
 are one: "Hypothesis: …", "My guess: …".
 
+## Diagrams
+
+When a structure, a flow or a set of relations reads better as boxes and
+arrows than as prose, draw it as a diagram.
+
+- **Write it with tyfold's `tyfold_graph_write` tool** into
+  `.tyfold-graphs/<name>.json` at the root of this repository, `<name>`
+  in kebab-case like a note's file name. Without the tool, write the same
+  JSON by hand (the format is in the tyfold repository's
+  `docs/GRAPH-PANE.md`, "The file") and validate it with
+  `tyfold ctl graph check .tyfold-graphs/<name>.json`.
+- **Give boxes no positions.** The layout is automatic, in tyfold and in
+  the `sapiary` dashboard alike.
+- **A box that stands for a note links to it** with a `ref` holding the
+  note's path from the repository root:
+  `"ref": { "path": "<topic>/<note>.md" }`.
+- **Show a diagram in a note** by writing `![[name]]` where it belongs. `![[...]]` is only for diagrams; `[[...]]` stays a link to a
+  note. An embed naming no diagram is reported like a broken link.
+- The facts rule above covers a diagram's labels and notes too.
+- A diagram is committed like a note: `note: <what changed>`.
+
 ## Working on notes
 
 - **Search before creating.** Grep for the topic first; extend an existing
