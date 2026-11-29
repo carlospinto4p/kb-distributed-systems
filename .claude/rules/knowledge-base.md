@@ -82,14 +82,13 @@ are one: "Hypothesis: …", "My guess: …".
 When a structure, a flow or a set of relations reads better as boxes and
 arrows than as prose, draw it as a diagram.
 
-- **Write it with tyfold's `tyfold_graph_write` tool** into
-  `.tyfold-graphs/<name>.json` at the root of this repository, `<name>`
-  in kebab-case like a note's file name. Without the tool, write the same
-  JSON by hand (the format is in the tyfold repository's
-  `docs/GRAPH-PANE.md`, "The file") and validate it with
-  `tyfold ctl graph check .tyfold-graphs/<name>.json`.
-- **Give boxes no positions.** The layout is automatic, in tyfold and in
-  the `sapiary` dashboard alike.
+- **Write it in the graph format** into `.graphs/<name>.json` at the root
+  of this repository, `<name>` in kebab-case like a note's file name. The
+  format, and what makes a file invalid, is in vademo's
+  [docs/graph-format.md](https://github.com/carlospinto4p/vademo/blob/main/docs/graph-format.md).
+  Check the file against that list before committing.
+- **Give boxes no positions.** The layout is automatic wherever the
+  diagram is shown.
 - **A box that stands for a note links to it** with a `ref` holding the
   note's path from the repository root:
   `"ref": { "path": "<topic>/<note>.md" }`.
