@@ -77,6 +77,24 @@ the exact wording matters, and keep quotes short.
 Opinions, plans and hypotheses are fine without sources, but say that they
 are one: "Hypothesis: …", "My guess: …".
 
+### Refresh old figures before using them
+
+Set 25th December 2026 at the owner's instruction, for every knowledge base.
+
+When the work uses a figure that changes over time (a price, a review count,
+a market size, a current version), check the date it was read. **If it is
+old, read it again from its source before quoting it or deciding from it.**
+Three months is old: that was the case that set this rule.
+
+- Update the source note, every note that repeats the figure, and their
+  dates, in the same change.
+- Check whether the new figure changes a conclusion, not only the number.
+- If the source cannot be reached, give the figure with its date and say it
+  was not refreshed.
+
+A figure about a fixed past moment (sales in a launch week, the median for
+2025) does not go stale this way.
+
 ## Diagrams
 
 When a structure, a flow or a set of relations reads better as boxes and
