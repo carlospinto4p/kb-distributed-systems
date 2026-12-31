@@ -1,0 +1,12 @@
+# See https://pre-commit.com for more information.
+# Install the hook with `uvx pre-commit install`.
+repos:
+  - repo: local
+    hooks:
+      - id: check-no-nul-bytes
+        name: Reject NUL bytes in text files
+        entry: .pre-commit-scripts/check_no_nul_bytes.sh
+        language: script
+        # Only files pre-commit classifies as text — real binaries (images,
+        # fonts) legitimately contain NUL and must not be flagged.
+        types: [text]
